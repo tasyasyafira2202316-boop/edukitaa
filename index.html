@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="http://localhost/edukita/">
+    <title>EduKita - Kolaborasi PKN & Bahasa Arab</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header style="clear: both; background: linear-gradient(to right, #007BFF, #00BFFF); color: white; text-align: center; padding: 20px; position: relative;">
+        <img src="assets/images/logo.jpg" alt="Logo EduKita" width="100" height="100" style="float: left; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.2); margin-right: 20px;">
+        <div style="margin-left: 130px; text-align: left; display: inline-block; vertical-align: middle;">
+            <h1>EduKita: Pembelajaran PKN dengan Sentuhan Bahasa Arab</h1>
+            <p>Untuk Siswa SMK</p>
+        </div>
+    </header>
+    <nav style="display: flex; justify-content: center; flex-wrap: wrap; background: #007BFF; padding: 10px;">
+        <a href="index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="materi/pancasila.html"><i class="fas fa-book"></i> Pancasila</a>
+        <a href="materi/hak_kewajiban.html"><i class="fas fa-balance-scale"></i> Hak & Kewajiban</a>
+        <a href="materi/pemerintahan.html"><i class="fas fa-building"></i> Pemerintahan</a>
+        <a href="materi/salam.html"><i class="fas fa-handshake"></i> Salam Arab</a>
+        <a href="materi/kosakata.html"><i class="fas fa-language"></i> Kosakata Arab</a>
+        <a href="quiz/quiz.html"><i class="fas fa-question-circle"></i> Quiz</a>
+        <a href="tentang.html"><i class="fas fa-info-circle"></i> Tentang</a>
+    </nav>
+    <div class="container">
+        <div class="main">
+            <div class="sidebar">
+                <h3>Menu Cepat</h3>
+                <ul style="list-style: none; padding: 0;">
+                    <li><a href="materi/pancasila.html">Pancasila</a></li>
+                    <li><a href="quiz/quiz.html">Coba Quiz</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="index.html">Home</a></li>
+                </ul>
+            </div>
+            <div class="content">
+                <h2>Selamat Datang di EduKita!</h2>
+                <p>Ini adalah web inovatif untuk pembelajaran siswa SMK. Fokus utama (80%) pada Pendidikan Kewarganegaraan (PKN) seperti Pancasila dan hak warga negara, dengan integrasi 20% Bahasa Arab sederhana untuk memperkaya nilai budaya dan toleransi (misalnya, salam damai selaras dengan sila Pancasila).</p>
+                <img src="assets/images/pancasila.jpg" alt="Ilustrasi Pancasila" width="400" onerror="this.src='https://via.placeholder.com/400x200?text=Pancasila'">
+                <p><strong>Inovasi:</strong> Belajar interaktif dengan quiz otomatis, audio pengucapan Arab, dan materi kolaboratif. Mulai dari <a href="materi/pancasila.html">Pancasila</a> atau <a href="quiz/quiz.html">Quiz</a>.</p>
+                <button onclick="window.location.href='materi/pancasila.html'">Mulai Belajar</button>
+            </div>
+        </div>
+    </div>
+    <footer style="clear: both; background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; width: 100%;">
+        <p>&copy; 2023 EduKita - Proyek Manajemen Inovasi. Dibuat untuk mata kuliah dengan inovasi kolaborasi mata pelajaran.</p>
+        <a href="tentang.html">Tentang Kami</a> | <a href="mailto:edukita@example.com">Kontak</a>
+    </footer>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
